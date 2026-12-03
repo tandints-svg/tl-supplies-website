@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123f2b">
+  <meta name="description" content="TL Supplies - wholesale grocery, fresh fruits and vegetables in Thimphu, Bhutan.">
+  <title>TL Supplies | Wholesale Grocery & Fresh Produce</title>
+  <style>
+    :root{--forest:#123f2b;--green:#1d7048;--mint:#eaf3ed;--gold:#d6a746;--ink:#17251d;--muted:#66756c;--paper:#fff;--surface:#f5f8f5;--line:#e3eae4;--shadow:0 18px 48px rgba(18,63,43,.10);--radius:22px}
+    *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:100px}body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);line-height:1.7;background:var(--paper);-webkit-font-smoothing:antialiased}img{max-width:100%;display:block}a{color:inherit}.container{width:min(1200px,calc(100% - 48px));margin:auto}
+    .topbar{background:var(--forest);color:#e9f2ec;font-size:12px;letter-spacing:.02em}.topbar-inner{min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:15px}.topbar a{color:#fff;text-decoration:none;font-weight:750}
+    header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(227,234,228,.9)}.nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo img{height:52px;width:auto;max-width:190px;object-fit:contain}nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(12px,1.7vw,24px);flex-wrap:wrap}nav a{text-decoration:none;color:#34483b;font-size:13px;font-weight:700;transition:.2s}nav a:hover{color:var(--green)}nav .nav-cta,nav .nav-ims{padding:10px 16px;border-radius:999px}nav .nav-cta{background:var(--green);color:#fff}nav .nav-cta:hover{background:var(--forest);color:#fff}nav .nav-ims{background:#f4e6c6;color:#513b12;font-weight:800}nav .nav-ims:hover{background:var(--gold);color:#2b281e}
+    .hero{position:relative;overflow:hidden;padding:clamp(65px,8vw,108px) 0;background:radial-gradient(ellipse at 85% 10%,rgba(214,167,70,.18),transparent 28%),linear-gradient(125deg,#f3f8f4 0%,#e7f1e9 55%,#fbfaf5 100%)}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(29,112,72,.10);border-radius:50%;right:-190px;bottom:-260px}.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:clamp(35px,6vw,78px)}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--green);font-size:11px;font-weight:850;letter-spacing:1.8px;text-transform:uppercase;margin-bottom:17px}.eyebrow:before{content:"";width:25px;height:2px;background:var(--gold)}.hero h1{max-width:650px;color:var(--forest);font-size:clamp(42px,5.5vw,70px);line-height:1.04;letter-spacing:-2.8px;margin-bottom:23px;font-weight:800}.hero p{max-width:570px;color:#56675d;font-size:clamp(15px,1.4vw,18px);margin-bottom:30px}.actions{display:flex;flex-wrap:wrap;gap:12px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:49px;padding:0 22px;border-radius:999px;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.01em;transition:transform .2s,box-shadow .2s,background .2s}.btn:hover{transform:translateY(-2px)}.btn-primary{background:var(--green);color:#fff;box-shadow:0 9px 22px rgba(29,112,72,.18)}.btn-primary:hover{background:var(--forest);box-shadow:0 12px 25px rgba(18,63,43,.2)}.btn-outline{color:var(--forest);border:1px solid #bdcfc2;background:rgba(255,255,255,.7)}.btn-outline:hover{background:#fff}.btn-ims{background:var(--gold);color:#302713}.btn-ims:hover{background:#c89632}
+    .hero-visual{position:relative;padding:0 0 18px 18px}.hero-photo{width:100%;height:clamp(300px,36vw,455px);object-fit:cover;border-radius:28px;box-shadow:var(--shadow);background:#dfe9e1}.hero-visual:before{content:"";position:absolute;inset:18px -12px -2px 38px;border:1px solid rgba(29,112,72,.22);border-radius:28px;z-index:-1}.hero-note{position:absolute;left:-8px;bottom:0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 20px;box-shadow:var(--shadow);font-size:13px;font-weight:800;color:var(--forest)}.hero-note span{display:block;color:var(--muted);font-weight:500;font-size:11px;margin-top:2px}
+    .trust-strip{border-bottom:1px solid var(--line);background:#fff}.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:25px 0;gap:20px;text-align:center}.trust-item{border-right:1px solid var(--line)}.trust-item:last-child{border:0}.trust-item strong{display:block;color:var(--forest);font-size:14px}.trust-item span{color:var(--muted);font-size:12px}
+    section{padding:clamp(64px,7vw,94px) 0}.section-heading{max-width:700px;margin:0 auto 42px;text-align:center}.section-heading .eyebrow{justify-content:center}.section-heading h2{color:var(--forest);font-size:clamp(30px,3.5vw,43px);line-height:1.15;letter-spacing:-1.2px;margin-bottom:13px}.section-heading p{color:var(--muted);font-size:15px}.about-grid{display:grid;grid-template-columns:1fr;gap:clamp(35px,6vw,75px);align-items:center}.about-mark{min-height:310px;border-radius:var(--radius);background:linear-gradient(145deg,#164d34,#2c8055);color:#fff;padding:clamp(30px,4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;box-shadow:var(--shadow);position:relative;overflow:hidden}.about-mark:after{content:none}.about-mark .big{position:relative;z-index:1;font-size:42px;line-height:1.05;font-weight:850;margin-bottom:13px}.about-mark p{position:relative;z-index:1;color:#e3f0e7;max-width:270px;font-size:14px}.about-copy h2{font-size:clamp(29px,3.3vw,40px);color:var(--forest);line-height:1.16;letter-spacing:-1px;margin-bottom:18px}.about-copy p{color:var(--muted);margin-bottom:14px;font-size:15px}.about-copy .btn{margin-top:10px}
+    .products,.price-list,.contact{background:var(--surface)}.product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.product-card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 5px 18px rgba(25,58,39,.035);transition:transform .25s,box-shadow .25s}.product-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.product-card img{width:100%;height:190px;object-fit:cover}.product-card-body{padding:21px 20px 24px}.product-card h3{color:var(--forest);font-size:17px;margin-bottom:7px}.product-card p{color:var(--muted);font-size:13px;line-height:1.65}
+    .price-layout{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}.price-card,.customer-access,.vacancy-panel{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;box-shadow:0 8px 25px rgba(25,58,39,.04)}.price-card h3,.customer-access h3,.vacancy-panel h3{color:var(--forest);font-size:21px;margin-bottom:8px}.price-card>p,.customer-access>p,.vacancy-panel>p{color:var(--muted);font-size:14px;margin-bottom:20px}.price-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}.price-table{width:100%;border-collapse:collapse;min-width:440px}.price-table th,.price-table td{text-align:left;padding:14px 13px;border-bottom:1px solid var(--line);font-size:13px}.price-table th{background:#edf4ee;color:var(--forest);font-size:11px;text-transform:uppercase;letter-spacing:.7px}.price-table tr:last-child td{border-bottom:0}.price-table td:last-child{color:var(--muted)}.access-note{background:#f0f6f1;border-left:3px solid var(--green);border-radius:10px;padding:16px;color:#3d5948;font-size:13px;margin:20px 0}.customer-access .btn{margin-top:2px}
+    .vacancies{background:#fff}.vacancy-panel{max-width:880px;margin:0 auto;text-align:center;padding:clamp(30px,5vw,50px);background:linear-gradient(135deg,#f7faf7,#fff);}.vacancy-icon{width:58px;height:58px;margin:0 auto 17px;border-radius:18px;display:grid;place-items:center;background:#e9f3eb;color:var(--green);font-size:28px;font-weight:700}.vacancy-panel .btn{margin-top:4px}
+    .delivery{background:#fff}.delivery-panel{display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:45px;background:linear-gradient(120deg,#edf5ef,#e6f0e8);padding:clamp(25px,4vw,48px);border-radius:26px}.delivery-copy h2{color:var(--forest);font-size:clamp(30px,3.4vw,41px);line-height:1.15;letter-spacing:-1px;margin-bottom:15px}.delivery-copy p{color:#53645a;margin-bottom:24px;font-size:15px}.delivery-image img{width:100%;height:300px;object-fit:contain;background:#fff;border-radius:17px;padding:12px}
+    .contact-panel{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;padding:clamp(28px,5vw,50px);text-align:center;box-shadow:var(--shadow)}.contact-panel h2{color:var(--forest);font-size:clamp(30px,3.4vw,41px);letter-spacing:-1px;margin-bottom:10px}.contact-panel>p{color:var(--muted);margin-bottom:24px}.contact-details{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin:24px 0 29px}.contact-detail{min-width:210px;background:#f6f8f6;border:1px solid var(--line);border-radius:13px;padding:15px 20px;font-size:14px}.contact-detail strong{display:block;color:var(--green);font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:3px}.contact-detail a{text-decoration:none;font-weight:800}
+    footer{background:#103e29;color:#e7f0e9;padding:29px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}footer p{font-size:12px;color:#d1e0d6}.footer-tagline{color:#f0d28c;font-weight:750}
+    @media(max-width:1000px){.nav-wrap{align-items:flex-start;padding:15px 0}.logo img{height:48px}nav{gap:10px 15px}.hero-inner{gap:35px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price-layout{grid-template-columns:1fr}}
+    @media(max-width:680px){.container{width:min(100% - 34px,560px)}.topbar-inner{justify-content:center;text-align:center;min-height:36px}.topbar-inner span:first-child{display:none}.nav-wrap{padding:13px 0;flex-direction:column;align-items:center;gap:12px}.logo img{height:45px}nav{width:100%;justify-content:center;gap:10px 14px}nav a{font-size:12px}nav .nav-cta,nav .nav-ims{padding:8px 12px}.hero{padding:56px 0 52px}.hero-inner,.about-grid,.delivery-panel{grid-template-columns:1fr}.hero h1{font-size:clamp(40px,12vw,55px);letter-spacing:-1.8px}.hero p{font-size:15px}.hero-visual{padding:0 0 12px 10px}.hero-photo{height:260px;border-radius:20px}.hero-visual:before{inset:12px -6px 0 24px;border-radius:20px}.hero-note{left:0;bottom:0;padding:12px 15px}.trust-inner{grid-template-columns:1fr;gap:13px;padding:20px 0}.trust-item{border:0}.trust-item span{display:block}.section-heading{margin-bottom:30px}section{padding:60px 0}.about-mark{min-height:220px}.product-grid{grid-template-columns:1fr;gap:16px}.product-card img{height:220px}.price-card,.customer-access,.vacancy-panel{padding:23px 18px}.delivery-panel{padding:24px;gap:24px}.delivery-image img{height:220px}.contact-panel{padding:28px 19px}.contact-detail{width:100%;min-width:0}.footer-inner{justify-content:center;text-align:center}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  
+    /* Colourful, polished visual refresh */
+    :root{
+      --forest:#123d55;--green:#087f70;--mint:#e4f7f1;--gold:#f4b942;
+      --ink:#1d2d3b;--muted:#617180;--paper:#fff;--surface:#f2f7fb;
+      --line:#dce7ee;--shadow:0 18px 48px rgba(18,61,85,.12);--radius:22px
+    }
+    .topbar{background:linear-gradient(90deg,#123d55,#087f70);color:#f2fffc}
+    header{border-bottom:1px solid #dbe8ed}
+    nav a:hover{color:#e17b35}
+    nav .nav-cta{background:#087f70}
+    nav .nav-cta:hover{background:#123d55}
+    nav .nav-ims{background:#fff0c9;color:#68450b}
+    nav .nav-ims:hover{background:#f4b942;color:#3c2a08}
+    .hero{
+      background:
+        radial-gradient(ellipse at 10% 15%,rgba(255,174,91,.28),transparent 30%),
+        radial-gradient(ellipse at 88% 78%,rgba(54,181,163,.22),transparent 32%),
+        linear-gradient(125deg,#fff5e9 0%,#edf8f7 52%,#eef4ff 100%)
+    }
+    .eyebrow{color:#087f70}
+    .eyebrow:before{background:#f28b45}
+    .hero h1{color:#123d55}
+    .hero p{color:#536878}
+    .btn-primary{background:linear-gradient(110deg,#087f70,#16a085);box-shadow:0 9px 22px rgba(8,127,112,.2)}
+    .btn-primary:hover{background:#123d55}
+    .btn-outline{color:#123d55;border-color:#b7d0d9}
+    .btn-ims{background:#f4b942;color:#49320b}
+    .btn-ims:hover{background:#efa52d}
+    .hero-photo{box-shadow:0 20px 50px rgba(18,61,85,.18)}
+    .hero-visual:before{border-color:rgba(242,139,69,.45)}
+    .hero-note{border-color:#f5dfc8;color:#123d55}
+    .trust-strip{background:linear-gradient(90deg,#fff,#f2fbf8,#fff)}
+    .trust-item strong{color:#123d55}
+    .trust-item:nth-child(2) strong{color:#087f70}
+    .trust-item:nth-child(3) strong{color:#d87935}
+    #about{background:linear-gradient(180deg,#fff 0%,#f7fbff 100%)}
+    .about-mark{background:linear-gradient(145deg,#123d55 0%,#087f70 58%,#31a58b 100%)}
+    .about-mark:after{color:rgba(255,255,255,.10)}
+    .about-copy h2,.section-heading h2,.delivery-copy h2,.contact-panel h2{color:#123d55}
+    .products{background:linear-gradient(180deg,#fff5ec 0%,#fffaf5 100%)}
+    .product-card{border-color:#e7e9e7;box-shadow:0 7px 22px rgba(36,64,78,.07)}
+    .product-card:nth-child(1){border-top:5px solid #f28b45}
+    .product-card:nth-child(2){border-top:5px solid #43a66f}
+    .product-card:nth-child(3){border-top:5px solid #e2b43e}
+    .product-card:nth-child(4){border-top:5px solid #5b91d1}
+    .product-card h3{color:#123d55}
+    .product-card:nth-child(1) h3{color:#d76c2e}
+    .product-card:nth-child(2) h3{color:#258653}
+    .product-card:nth-child(3) h3{color:#a77913}
+    .product-card:nth-child(4) h3{color:#477db8}
+    .price-list{background:linear-gradient(135deg,#eaf7f5 0%,#f1f5ff 100%)}
+    .price-card,.customer-access,.vacancy-panel{border-color:#d9e8e9;box-shadow:0 10px 28px rgba(18,61,85,.07)}
+    .price-table th{background:#dff2ed;color:#075e55}
+    .price-table td:last-child{color:#087f70;font-weight:750}
+    .access-note{background:#fff5dc;border-left-color:#f0ad32;color:#70551b}
+    .vacancies{background:linear-gradient(180deg,#fff 0%,#fff8ee 100%)}
+    .vacancy-panel{background:linear-gradient(120deg,#fff1df,#fff,#eef8f5)}
+    .vacancy-icon{background:#ffead7;color:#df7835}
+    .delivery-panel{background:linear-gradient(120deg,#e2f5ef 0%,#eaf2ff 100%)}
+    .delivery-image img{border:1px solid #dce9ed;box-shadow:0 12px 30px rgba(18,61,85,.09)}
+    .contact{background:linear-gradient(135deg,#edf5ff 0%,#f3fbf8 100%)}
+    .contact-panel{border-color:#dce8eb}
+    .contact-detail{background:#f3f8fa;border-color:#dce8eb}
+    .contact-detail:nth-child(1) strong{color:#087f70}
+    .contact-detail:nth-child(2) strong{color:#477db8}
+    .contact-detail:nth-child(3) strong{color:#d87935}
+    footer{background:linear-gradient(100deg,#123d55,#087f70)}
+    .footer-tagline{color:#ffe09a}
+    @media(max-width:700px){
+      .hero{background:linear-gradient(145deg,#fff5e9,#edf8f7 65%,#eef4ff)}
+      .products{background:#fff8f1}
+      .price-list{background:#edf7f5}
+    }
+
+  
+    /* Compact layout: smaller headings and tighter spacing */
+    body{font-size:15px;line-height:1.55}
+    .topbar{padding:6px 0;font-size:12px}
+    header{padding:10px 0}
+    .logo img{max-height:48px}
+    nav{gap:16px}
+    nav a{font-size:13px}
+    .hero{padding:42px 0 38px}
+    .hero h1{font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-1px;margin:8px 0 12px}
+    .hero p{font-size:15px;line-height:1.55}
+    .eyebrow{font-size:11px;letter-spacing:1.2px;margin-bottom:7px}
+    .hero-actions{margin-top:17px;gap:9px}
+    .btn{padding:9px 15px;font-size:13px}
+    .hero-photo{max-height:340px;object-fit:cover}
+    .trust-strip{padding:13px 0}
+    .trust-item{padding:4px 10px}
+    .trust-item strong{font-size:15px}
+    .trust-item span{font-size:11px}
+    section{padding:46px 0}
+    .section-heading{margin:0 auto 22px;max-width:700px}
+    .section-heading h2,.about-copy h2,.delivery-copy h2,.contact-panel h2{font-size:clamp(22px,2.7vw,30px);line-height:1.2;letter-spacing:-.5px;margin:5px 0 9px}
+    .section-heading p,.about-copy p,.delivery-copy p,.contact-panel p{font-size:14px;line-height:1.55}
+    .about-grid{grid-template-columns:1fr;gap:30px}
+    .about-mark{min-height:215px}
+    .product-grid{gap:14px}
+    .product-card{padding:15px;border-radius:16px}
+    .product-card img{height:135px;object-fit:cover}
+    .product-card h3{font-size:16px;margin:9px 0 5px}
+    .product-card p{font-size:13px;line-height:1.45}
+    .price-card,.customer-access,.vacancy-panel{padding:18px;border-radius:16px}
+    .price-card h3,.customer-access h3,.vacancy-panel h3{font-size:17px;margin:0 0 9px}
+    .price-table th,.price-table td{padding:8px 10px;font-size:13px}
+    .delivery-panel{padding:22px;gap:22px;border-radius:18px}
+    .delivery-image img{max-height:245px;object-fit:cover}
+    .contact-panel{padding:22px;border-radius:18px}
+    .contact-detail{padding:12px 14px}
+    footer{padding:22px 0;font-size:12px}
+    @media(max-width:700px){
+      header{padding:8px 0}
+      .logo img{max-height:40px}
+      nav{gap:8px}
+      nav a{font-size:12px}
+      .hero{padding:30px 0 27px}
+      .hero h1{font-size:29px;line-height:1.14}
+      .hero p{font-size:14px}
+      .hero-photo{max-height:235px}
+      section{padding:35px 0}
+      .section-heading{margin-bottom:18px}
+      .section-heading h2,.about-copy h2,.delivery-copy h2,.contact-panel h2{font-size:23px}
+      .product-grid{gap:11px}
+      .product-card{padding:12px}
+      .product-card img{height:105px}
+      .product-card h3{font-size:15px}
+      .delivery-panel,.contact-panel{padding:17px}
+    }
+    
+
+    /* Further reduce heading and subheading sizes consistently */
+    h1{font-size:clamp(25px,3.2vw,36px)!important;line-height:1.16!important}
+    h2{font-size:clamp(20px,2.35vw,26px)!important;line-height:1.22!important}
+    h3{font-size:16px!important;line-height:1.3!important}
+    h4{font-size:14px!important;line-height:1.35!important}
+    .section-heading h2,.about-copy h2,.delivery-copy h2,.contact-panel h2{
+      font-size:clamp(20px,2.35vw,26px)!important;line-height:1.22!important
+    }
+    .product-card h3,.price-card h3,.customer-access h3,.vacancy-panel h3{
+      font-size:15px!important;line-height:1.3!important
+    }
+    .eyebrow{font-size:10px!important;letter-spacing:1px!important}
+    .section-heading p,.about-copy p,.delivery-copy p,.contact-panel p{
+      font-size:13px!important;line-height:1.5!important
+    }
+    @media(max-width:700px){
+      h1{font-size:26px!important}
+      h2,.section-heading h2,.about-copy h2,.delivery-copy h2,.contact-panel h2{font-size:21px!important}
+      h3{font-size:15px!important}
+      h4{font-size:13px!important}
+    }
+
+
+    /* Smaller primary page title */
+    .hero h1{
+      font-size:clamp(23px,2.8vw,32px)!important;
+      line-height:1.18!important;
+      letter-spacing:-.55px!important;
+      max-width:620px
+    }
+    @media(max-width:700px){
+      .hero h1{font-size:24px!important;line-height:1.2!important}
+    }
+
+
+    /* Uniformly compact all titles, section headings and card subheadings */
+    h1, .hero h1 {
+      font-size: clamp(22px, 2.5vw, 29px) !important;
+      line-height: 1.2 !important;
+      letter-spacing: -.4px !important;
+    }
+    h2, .section-heading h2, .about-copy h2,
+    .delivery-copy h2, .contact-panel h2 {
+      font-size: clamp(19px, 2vw, 23px) !important;
+      line-height: 1.25 !important;
+      letter-spacing: -.25px !important;
+      margin-top: 4px !important;
+      margin-bottom: 8px !important;
+    }
+    h3, .product-card h3, .price-card h3,
+    .customer-access h3, .vacancy-panel h3 {
+      font-size: 14px !important;
+      line-height: 1.3 !important;
+      margin-top: 7px !important;
+      margin-bottom: 5px !important;
+    }
+    h4, h5, h6 {
+      font-size: 13px !important;
+      line-height: 1.35 !important;
+    }
+    .eyebrow {
+      font-size: 9px !important;
+      letter-spacing: .9px !important;
+    }
+    @media (max-width: 700px) {
+      h1, .hero h1 { font-size: 23px !important; }
+      h2, .section-heading h2, .about-copy h2,
+      .delivery-copy h2, .contact-panel h2 { font-size: 20px !important; }
+      h3, .product-card h3, .price-card h3,
+      .customer-access h3, .vacancy-panel h3 { font-size: 14px !important; }
+    }
+
+
+    /* Extra-small typography for every heading and section title */
+    h1, .hero h1 {
+      font-size: clamp(20px, 2.1vw, 25px) !important;
+      line-height: 1.2 !important;
+      letter-spacing: -.25px !important;
+    }
+    h2, .section-heading h2, .about-copy h2,
+    .delivery-copy h2, .contact-panel h2 {
+      font-size: clamp(17px, 1.7vw, 20px) !important;
+      line-height: 1.25 !important;
+      letter-spacing: 0 !important;
+    }
+    h3, .product-card h3, .price-card h3,
+    .customer-access h3, .vacancy-panel h3 {
+      font-size: 13px !important;
+      line-height: 1.3 !important;
+    }
+    h4, h5, h6 { font-size: 12px !important; line-height: 1.3 !important; }
+    .eyebrow { font-size: 8px !important; letter-spacing: .7px !important; }
+    @media (max-width: 700px) {
+      h1, .hero h1 { font-size: 21px !important; }
+      h2, .section-heading h2, .about-copy h2,
+      .delivery-copy h2, .contact-panel h2 { font-size: 18px !important; }
+      h3, .product-card h3, .price-card h3,
+      .customer-access h3, .vacancy-panel h3 { font-size: 13px !important; }
+    }
+
+
+
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>Your trusted wholesale supply partner in Thimphu</span>
+      <span>Call us: <a href="tel:17418584">17418584</a></span>
+    </div>
+  </div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a class="logo" href="#home" aria-label="TL Supplies home">
+        <img src="images/tl-logo.webp" alt="TL Supplies Logo">
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#products">Products</a>
+        <a href="#price-list">Price List</a>
+        <a href="#vacancies">Vacancies</a>
+        <a href="#delivery">Delivery</a>
+        <a class="nav-cta" href="#contact">Contact Us</a>
+        <a class="nav-ims" href="/ims/" aria-label="Open TL Supplies IMS login">IMS Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="eyebrow">TL Supplies · Thimphu, Bhutan</div>
+          <h1>Quality Supplies.<br>Reliable Service.</h1>
+          <p>Your dependable wholesale partner for fresh fruits, vegetables and everyday grocery essentials. We serve businesses and customers with quality products and attentive service.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Get in Touch</a>
+            <a class="btn btn-outline" href="#products">Explore Products</a>
+            <a class="btn btn-ims" href="/ims/" aria-label="Open TL Supplies IMS login">TL Supplies IMS Login</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img class="hero-photo" src="images/fruits.webp" alt="Fresh fruits supplied by TL Supplies" fetchpriority="high">
+          <div class="hero-note">Your wholesale partner<span>Fresh produce & grocery supplies</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-inner">
+        <div class="trust-item"><strong>Fresh Produce</strong><span>Fruits and vegetables</span></div>
+        <div class="trust-item"><strong>Grocery Essentials</strong><span>Everyday supply needs</span></div>
+        <div class="trust-item"><strong>Wholesale Service</strong><span>Serving shops and customers</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <div class="eyebrow">About our business</div>
+          <h2>A dependable supply partner for your business</h2>
+          <p>TL Supplies is engaged in grocery and vegetable wholesale business, providing a range of products to customers.</p>
+          <p>We aim to deliver quality supplies and dependable service to our valued customers in Thimphu and beyond.</p>
+          <a class="btn btn-primary" href="#contact">Contact TL Supplies</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">What we supply</div>
+          <h2>Our Products</h2>
+          <p>Explore our range of fresh produce and grocery supplies for everyday and wholesale needs.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <img src="images/fruits.webp" alt="Fresh fruits">
+            <div class="product-card-body">
+              <h3>Fresh Fruits</h3>
+              <p>Quality fruits for wholesale and retail customers.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="images/vegetables.webp" alt="Fresh vegetables" loading="lazy">
+            <div class="product-card-body">
+              <h3>Fresh Vegetables</h3>
+              <p>A variety of fresh vegetables for our customers.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="images/grocery.webp" alt="Grocery products" loading="lazy">
+            <div class="product-card-body">
+              <h3>Grocery Products</h3>
+              <p>Daily grocery essentials and wholesale supplies.</p>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="images/wholesale.webp" alt="Wholesale supplies" loading="lazy">
+            <div class="product-card-body">
+              <h3>Wholesale Supplies</h3>
+              <p>Bulk supplies for shops and business customers.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="price-list" id="price-list">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Prices and customer information</div>
+          <h2>Item Price List</h2>
+          <p>View publicly available price information or request access to customer-specific wholesale prices.</p>
+        </div>
+        <div class="price-layout">
+          <div class="price-card">
+            <h3>Public Price List</h3>
+            <p>Public item prices will be displayed here when the current product details and rates are added.</p>
+            <div class="price-table-wrap">
+              <table class="price-table">
+                <thead><tr><th>Item</th><th>Unit</th><th>Price (Nu.)</th></tr></thead>
+                <tbody>
+                  <tr><td colspan="3" style="text-align:center;padding:24px;color:#65736b;">The public price list is being prepared. Please contact us for current prices.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="customer-access">
+            <h3>Customer Price Access</h3>
+            <p>Registered customers will be able to view their approved wholesale prices in a secure customer account.</p>
+            <div class="access-note"><strong>Customer login setup pending</strong><br>Secure sign-in and approved customer accounts must be connected to a protected database before restricted prices can be shown.</div>
+            <a class="btn btn-primary" href="tel:17418584">Request Customer Access</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="vacancies" id="vacancies">
+      <div class="container">
+        <div class="section-heading">
+          <div class="eyebrow">Work with us</div>
+          <h2>Vacancy Announcements</h2>
+          <p>Find information about employment opportunities at TL Supplies.</p>
+        </div>
+        <div class="vacancy-panel">
+          <div class="vacancy-icon" aria-hidden="true">＋</div>
+          <h3>Career Opportunities at TL Supplies</h3>
+          <p>New vacancy announcements will be published in this section, including the position, application requirements and closing date. For employment enquiries, please contact TL Supplies directly.</p>
+          <a class="btn btn-primary" href="tel:17418584">Enquire About Vacancies</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="delivery" id="delivery">
+      <div class="container delivery-panel">
+        <div class="delivery-copy">
+          <div class="eyebrow">Convenient and dependable</div>
+          <h2>Delivery Services</h2>
+          <p>TL Supplies provides dependable delivery of fresh fruits, vegetables and grocery products to our customers. We are committed to quality products and timely service.</p>
+          <a class="btn btn-primary" href="tel:17418584">Call 17418584</a>
+        </div>
+        <div class="delivery-image">
+          <img src="images/tlvan.webp" alt="TL Supplies delivery vehicle" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="eyebrow">We would be happy to hear from you</div>
+          <h2>Contact TL Supplies</h2>
+          <p>Interested in our products or wholesale services? Get in touch with us for enquiries.</p>
+          <div class="contact-details">
+            <div class="contact-detail"><strong>Business</strong>TL Supplies</div>
+            <div class="contact-detail"><strong>Location</strong>Olakha, Thimphu, Bhutan</div>
+            <div class="contact-detail"><strong>Phone</strong><a href="tel:17418584">17418584</a></div>
+          </div>
+          <a class="btn btn-primary" href="tel:17418584">Call Us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>© 2026 TL Supplies. All Rights Reserved.</p>
+      <p class="footer-tagline">Quality Supplies. Reliable Service.</p>
+    </div>
+  </footer>
+</body>
+</html>
